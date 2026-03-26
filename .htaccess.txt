@@ -1,0 +1,3 @@
+RewriteEngine On
+RewriteRule ^([a-zA-Z0-9_-]+)$ index.php?patient_code=$1 [QSA,L]
+RewriteRule ^([a-zA-Z0-9_-]+)/upload$ api/upload.php?patient_code=$1 [QSA,L]
